@@ -1,5 +1,6 @@
 streamlit
 openai
+openai-agents
 PyPDF2
 chromadb
 pypdf
